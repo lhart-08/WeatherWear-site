@@ -12,7 +12,9 @@ set_site_information(
     sources=[
         "https://drafter-edu.github.io/drafter/"
     ],
-    planning=[],
+    planning=["https://github.com/lhart-08/WeatherWear-site/blob/main/Copy%20of%20CS1%20Final%20Project%200_%20Pick%20a%20Problem.pdf",
+              "https://github.com/lhart-08/WeatherWear-site/blob/main/Copy%20of%20CS1%20Final%20Project%201_%20Design.pdf",
+              "https://github.com/lhart-08/WeatherWear-site/blob/main/LLM%20Develop%20and%20Deploy%20Convo.pdf"],
     links=["https://drive.google.com/file/d/1Ia3ZvZ52bmwiMFTzgy1sxj2mXhtJ4T5J/view?usp=sharing"]
 )
 
