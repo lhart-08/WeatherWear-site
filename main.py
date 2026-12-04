@@ -3,6 +3,19 @@ from bakery import assert_equal
 from drafter import *
 import random
 
+hide_debug_information()
+set_website_title("WeatherWear")
+set_website_framed(False)
+set_site_information(
+    author="Lauren Hart",
+    description="Get personalized outfit recommendations based on your local weather",
+    sources=[
+        "https://drafter-edu.github.io/drafter/"
+    ],
+    planning=[],
+    links=["https://drive.google.com/file/d/1Ia3ZvZ52bmwiMFTzgy1sxj2mXhtJ4T5J/view?usp=sharing"]
+)
+
 @dataclass
 class Outfit:
     top: str
